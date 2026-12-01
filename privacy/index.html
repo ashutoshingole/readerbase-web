@@ -1,72 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Readerbase</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1a1a1a; }
-    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
-    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
-    .meta { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
-    a { color: #5c4d3c; }
-    ul { padding-left: 1.25rem; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 48px 20px; line-height: 1.7; color: #2b2118; background: #faf6f1; }
+    .content { background: #ffffff; border-radius: 16px; padding: 36px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+    h1 { margin-top: 0; color: #3d2616; }
+    h2 { margin-top: 28px; color: #3d2616; font-size: 1.2rem; }
+    a { color: #9c4a1a; }
   </style>
 </head>
 <body>
-  <p><a href="../">← Readerbase</a></p>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: <time datetime="2026-05-03">May 3, 2026</time></p>
+  <div class="content">
+    <p><a href="/">&larr; Back to Readerbase</a></p>
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> December 2, 2026</p>
+    <p>Readerbase ("the App") is an independent, non-commercial personal library and literary feed reader developed by Ashutosh Ingole. Readerbase does not require user accounts, does not run developer backend servers, and contains no advertising or analytics SDKs.</p>
 
-  <p>At Readerbase, we believe your reading journey and personal reflections belong to you. This Privacy Policy explains how the Readerbase application ("App") handles information. The app is designed as a private, offline-first library on your device. We do not operate our own servers for your books or notes, and we do not sell personal information.</p>
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>All personal library data—including your books, shelves, ratings, notes, vault entries, bookmarked article links, lent-book records (borrower names, optional phone numbers or emails entered manually by you), and your local display name and avatar—is stored exclusively on your device. If you export a backup, a JSON file is created locally and shared only to destinations you choose via your device's system share sheet.</p>
 
-  <h2>1. Data collection and local storage</h2>
-  <p>We do not collect or store your library or notes on our servers. Readerbase does not require an account, login, or password. Because we do not run a backend that holds your content, we cannot access:</p>
-  <ul>
-    <li>The books you add to your library</li>
-    <li>The custom tags or shelves you create</li>
-    <li>The articles you save or read in your Feed</li>
-    <li>The private notes or excerpts you keep in your Vault</li>
-  </ul>
-  <p>All of this information stays on your device's internal storage (iOS or Android) unless you explicitly export it.</p>
+    <h2>2. Camera, Photos &amp; Biometric Lock</h2>
+    <ul>
+      <li><strong>Camera &amp; Barcode Scanning:</strong> Used locally on your device to scan book ISBN barcodes (processed on-device via Google ML Kit barcode scanning) or capture photos for book covers and your local profile avatar.</li>
+      <li><strong>Photo Picker:</strong> When you choose an image from your gallery for a book cover or profile avatar, Readerbase uses your operating system's built-in photo picker so only the single image you select is copied locally into app storage.</li>
+      <li><strong>Biometric Lock (Optional):</strong> If enabled in Settings, Face ID, Touch ID, or Android biometric authentication is handled strictly by your operating system. Readerbase never accesses or stores biometric data.</li>
+    </ul>
 
-  <h2>2. Device permissions</h2>
-  <p>The App requests permissions only for the features below. Processing stays on your device:</p>
-  <ul>
-    <li>Camera: used only to scan ISBN barcodes on physical books. We do not record video, store photos for our use, or send image data to our servers.</li>
-    <li>Biometrics (Face ID, Touch ID, fingerprint): if you lock the app or Vault with biometrics, your operating system performs authentication. The App receives only a success or failure result and cannot read your biometric data.</li>
-    <li>Storage or files: used when you choose to export a backup of your library or restore from a backup file.</li>
-  </ul>
+    <h2>3. External Network Requests &amp; Third-Party Content</h2>
+    <ul>
+      <li><strong>Book Metadata Lookup:</strong> When you scan an ISBN or search for a book online, your search query or ISBN is sent directly from your device to the <strong>Google Books API</strong> and/or <strong>Open Library (openlibrary.org)</strong> to retrieve public book metadata and cover images.</li>
+      <li><strong>Literary RSS Feeds &amp; WebView:</strong> Readerbase fetches public RSS/Atom XML feeds directly from literary publications. When you open an article, the original publisher's webpage loads inside an in-app browser or your external browser and is governed by that publisher's own privacy and cookie policies.</li>
+      <li><strong>SDK Diagnostics:</strong> Bundled platform libraries such as Google ML Kit may perform standard SDK integrity/diagnostic checks governed by Google's privacy terms.</li>
+    </ul>
 
-  <h2>3. Network requests and third-party services</h2>
-  <p>Your library and Vault content stay on your device, but the App uses the internet for some tasks:</p>
-  <ul>
-    <li>Book metadata and covers: when you search by title, author, or ISBN, the App queries public book databases (such as Google Books or Open Library) for details like title, author, description, and cover art.</li>
-    <li>Article feeds: when you refresh your Feed, the App downloads content from the RSS feeds and sources you configured.</li>
-    <li>Reading articles: when you open an article, content may load in an in-app browser or viewer. Third-party publishers may use cookies or similar technologies under their own policies.</li>
-  </ul>
-  <p>When the App contacts external services, those providers may log standard technical data (for example, your IP address), similar to visiting their website in any browser. Readerbase does not operate those servers and does not keep a log of your searches on our side.</p>
+    <h2>4. Local Notifications</h2>
+    <p>If enabled, Readerbase schedules local on-device notifications for book-lending reminders and periodic literary feed updates. Notification tokens are never sent to external push servers.</p>
 
-  <h2>4. Backups and data portability</h2>
-  <p>Because data is stored locally, uninstalling the App or losing your device can delete your content unless you have a backup. You may export your data from the App and save files on your device or upload them to a cloud provider you trust (for example, iCloud or Google Drive). Once your files are with another service, that provider's terms and privacy policy govern them.</p>
+    <h2>5. User-Initiated Support &amp; Feedback</h2>
+    <p>When you tap "Send Feedback," Readerbase opens your device's mail app addressed to <a href="mailto:feedback@readerbase.in">feedback@readerbase.in</a> and pre-fills your app version, device model, and OS version inside the draft body for troubleshooting. Nothing is sent unless you choose to send that email.</p>
 
-  <h2>5. Analytics and advertising</h2>
-  <p>Readerbase is free and community-focused. We do not monetize personal data.</p>
-  <ul>
-    <li>No analytics SDKs: we do not use third-party analytics tools to track your behavior, screen views, or time spent in the App.</li>
-    <li>No ads: we do not show advertisements or integrate third-party ad networks.</li>
-  </ul>
+    <h2>6. Data Deletion</h2>
+    <p>Because Readerbase creates no cloud account, you can erase your data at any time using "Erase All Data" in Settings or by uninstalling the App.</p>
 
-  <h2>6. Children's privacy</h2>
-  <p>The App is not directed at children to collect data, and we do not knowingly collect personal information from anyone, including children under 13. Since content is not uploaded to our servers, information remains on the device under the control of the device owner.</p>
-
-  <h2>7. Your privacy rights and regional information</h2>
-  <p>Depending on where you live, privacy laws may grant you rights over personal data. Readerbase processes your library and notes locally on your device and does not maintain user accounts or a central copy of your content on our servers. You can access, export, or delete your data using the App and your device's storage settings. If you contact us through Send Feedback, we only receive what you choose to include in your message. California residents: we do not sell personal information as defined under the CCPA/CPRA.</p>
-
-  <h2>8. Changes to this policy</h2>
-  <p>We may update this Privacy Policy when features change how data is handled (for example, if optional cloud sync is introduced in the future). We will update the effective date and show the revised policy in the App. Please review this page from time to time.</p>
-
-  <h2>9. Contact us</h2>
-  <p>Questions or concerns? Use Send Feedback in the app menu. Your email app will open so you can reach us directly. We do not operate a backend inbox inside the App.</p>
+    <h2>7. Contact</h2>
+    <p>Questions about this Privacy Policy can be sent to <a href="mailto:feedback@readerbase.in">feedback@readerbase.in</a>.</p>
+  </div>
 </body>
 </html>
