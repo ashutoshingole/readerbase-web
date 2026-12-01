@@ -1,56 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Readerbase — download on the App Store or Google Play." />
-  <title>Readerbase</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readerbase — Personal Book Library & Literary Feed</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 28rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
-    h1 { font-size: 1.25rem; }
-    a { color: #5c4d3c; }
-    .muted { color: #666; font-size: 0.9rem; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 48px 20px; line-height: 1.65; color: #2b2118; background: #faf6f1; }
+    .card { background: #ffffff; border-radius: 16px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); margin-top: 24px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; color: #3d2616; }
+    .tag { color: #8c5a32; font-weight: 600; font-size: 0.95rem; }
+    a { color: #9c4a1a; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+    footer { margin-top: 40px; font-size: 0.9rem; color: #6e5f53; }
   </style>
 </head>
 <body>
+  <div class="tag">Available on iOS &amp; Android</div>
   <h1>Readerbase</h1>
-  <p class="muted">A quiet space for readers. Choose your store:</p>
-  <p><a href="https://play.google.com/store/apps/details?id=com.example.lit_library_app">Google Play (Android)</a></p>
-  <p><a id="ios-store-link" href="#">App Store (iOS)</a></p>
-  <p class="muted"><a href="privacy/">Privacy policy</a></p>
-  <script>
-    (function () {
-      var PLAY = "https://play.google.com/store/apps/details?id=com.example.lit_library_app";
-      // After first App Store release, set only the numeric id (e.g. 6751234567).
-      var APP_STORE_NUMERIC_ID = "YOUR_NUMERIC_APP_ID";
-      var APP_STORE_HTTPS = (APP_STORE_NUMERIC_ID.indexOf("YOUR_") === -1)
-        ? "https://apps.apple.com/app/id" + APP_STORE_NUMERIC_ID
-        : "https://apps.apple.com/search?term=" + encodeURIComponent("Readerbase");
+  <p>A calm, private personal book library and curated literary reading feed—with zero accounts, zero ads, and 100% local ownership of your shelves.</p>
 
-      /** Opens the native App Store app on iPhone/iPad (https:// often stays in Safari / in-app browser). */
-      function appStoreNativeUrl(httpsUrl) {
-        return httpsUrl.replace(/^https:\/\//i, "itms-apps://");
-      }
+  <div class="card">
+    <h2>Key Features</h2>
+    <ul>
+      <li><strong>Catalog effortlessly:</strong> Scan ISBN barcodes or search online to organize books across custom shelves, favorites, notes, ratings, and lent-book reminders.</li>
+      <li><strong>Curated Literary Feed:</strong> Follow essays, reviews, and literary journalism from respected publications in one clean feed, and bookmark links to revisit later.</li>
+      <li><strong>Private by Design:</strong> No sign-ups, no cloud tracking, no subscriptions, and local JSON backup/restore under your control.</li>
+    </ul>
+  </div>
 
-      var APP_STORE_NATIVE = appStoreNativeUrl(APP_STORE_HTTPS);
-      var ua = navigator.userAgent || navigator.vendor || "";
-      var ios = /iPad|iPhone|iPod/i.test(ua)
-        || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-      var android = /Android/i.test(ua);
+  <div class="card" id="support">
+    <h2>App Support &amp; Feedback</h2>
+    <p>Need help with Readerbase, have a question about a backup, or want to suggest an improvement? Reach out directly:</p>
+    <p>Email: <a href="mailto:feedback@readerbase.in">feedback@readerbase.in</a></p>
+  </div>
 
-      var iosLink = document.getElementById("ios-store-link");
-      if (iosLink) {
-        iosLink.href = APP_STORE_NATIVE;
-      }
-
-      if (android) {
-        window.location.replace(PLAY);
-        return;
-      }
-      if (ios) {
-        window.location.replace(APP_STORE_NATIVE);
-      }
-    })();
-  </script>
+  <footer>
+    <p>&copy; 2026 Ashutosh Ingole &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="mailto:feedback@readerbase.in">Support</a></p>
+  </footer>
 </body>
 </html>
